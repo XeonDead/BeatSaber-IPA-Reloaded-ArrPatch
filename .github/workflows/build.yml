@@ -7,6 +7,10 @@ on:
   pull_request:
     branches:
       - master
+  workflow_dispatch:
+    tags:
+      description: 'Manual run'  
+
 
 defaults:
   run:
